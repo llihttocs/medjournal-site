@@ -382,3 +382,111 @@ footer {
         font-size: 1.6rem;
     }
 }
+
+
+/* ========================================
+   Support Page
+   ======================================== */
+
+/* MARK: Contact Card */
+
+.support-contact {
+    background: var(--primary-light);
+    border-radius: var(--radius);
+    padding: 30px;
+    margin: 30px 0;
+    text-align: center;
+}
+
+.support-contact h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.support-contact p:last-child {
+    margin-bottom: 0;
+}
+
+/* MARK: Support Button */
+
+.support-button {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.support-button:hover {
+    background: var(--primary-dark);
+}
+
+/* MARK: Privacy Notice */
+
+.support-notice {
+    background: #FFF3E0;
+    color: #4E2A00;
+    border-left: 4px solid #F57C00;
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin: 25px 0;
+}
+
+/* MARK: Frequently Asked Questions */
+
+.faq-list {
+    margin: 25px 0;
+}
+
+.faq-list details {
+    background: var(--background);
+    border: 1px solid #CFD8DC;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+}
+
+.faq-list summary {
+    color: var(--primary);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.faq-list summary:hover {
+    color: var(--primary-dark);
+}
+
+.faq-list details[open] {
+    background: var(--primary-light);
+    border-color: #80CBC4;
+}
+
+.faq-list details[open] summary {
+    margin-bottom: 15px;
+}
+
+.faq-list details p:last-child {
+    margin-bottom: 0;
+}
+
+/* MARK: Support Mobile Layout */
+
+@media (max-width: 550px) {
+
+    .support-contact {
+        padding: 20px;
+    }
+
+    .support-button {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .faq-list details {
+        padding: 14px;
+    }
+}
+
